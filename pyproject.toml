@@ -1,0 +1,7 @@
+[project]
+name = "ati-np-parser"
+version = "0.1.0"
+description = "Парсер форума недобросовестных партнеров АТИ"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
