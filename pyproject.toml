@@ -11,3 +11,33 @@ dev = [
     "pre-commit>=4.3.0",
     "ruff>=0.14.1",
 ]
+
+[tool.ruff.lint]
+select = [
+  "A",
+  "ARG",
+  "B",
+  "C4",
+  "DTZ",
+  "E",
+  "F",
+  "FAST",
+  "FURB",
+  "I",
+  "N",
+  "PERF",
+  "PLE",
+  "PLR",
+  "PLW",
+  "PT",
+  "PTH",
+  "PYI",
+  "RET",
+  "RUF",
+  "SIM",
+  "T20",
+  "TC",
+  "TRY",
+  "UP",
+  "W",
+]
